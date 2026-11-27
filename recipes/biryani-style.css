@@ -1,0 +1,29 @@
+* {
+    width: 310px;
+}
+
+body {
+    background-color: rgba(228, 175, 29, 0.24);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#b-navigate {
+    font-size: 25px;
+    box-sizing: border-box;
+    display: block;
+    color: aliceblue;
+    background-color: rgb(33, 33, 216);
+    margin-left: 40px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    padding-left: 115px;
+    padding-top: 15px;
+    width: 310px;
+    height: 60px;
+    border-radius: 15px;
+    
+}
+
+img {
+    border-radius: 10px;
+}
